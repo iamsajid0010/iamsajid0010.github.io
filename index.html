@@ -181,6 +181,12 @@ nav ul a.nav-cta:hover{background:var(--cta-hover)}
 .plinks .plink{margin-top:0}
 .proj.feature{grid-column:1/-1;border-color:var(--soft-bd)}
 .plink .ic{width:16px;height:16px}
+.pts{list-style:none;display:grid;gap:8px;margin:0 0 18px;padding:0;color:var(--muted);font-size:.92rem}
+.pts li{position:relative;padding-left:20px}
+.pts li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:1px;background:var(--accent)}
+.pts b{color:var(--text);font-weight:600}
+.proj .note{font-size:.8rem;color:var(--dim);margin:-6px 0 16px}
+@media(min-width:861px){.proj.feature .pts{grid-template-columns:1fr 1fr;gap:8px 28px}}
 /* timeline */
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px}
 .col-title{font-size:.8rem;font-family:var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}
@@ -501,34 +507,68 @@ body.intro-lock{overflow:hidden}
     <div class="grid gp">
       <article class="card proj feature rv">
         <div class="num">01 &middot; FEATURED</div>
+        <h3>LoadShedding Sync</h3>
+        <p>A free, local-first power-outage tracker and planner for small businesses in Bangladesh, such as factories, poultry farms, freelancers and village shops. It forecasts likely outage windows and estimates generator fuel savings in taka.</p>
+        <ul class="pts">
+          <li><b>Crowd and hardware input:</b> community outage reports plus optional ESP8266 mains-loss signals.</li>
+          <li><b>Forecasting:</b> probability windows with confidence badges, from a baseline model and a gradient-boosting model.</li>
+          <li><b>Planner:</b> turns forecasts into an action plan with fuel-cost estimates.</li>
+          <li><b>Trust and privacy:</b> rate limits, one vote per device, outlier rejection, and only coarse geohashes stored.</li>
+          <li><b>Accessible UI:</b> Bangla and English, light and dark themes, WCAG AA contrast.</li>
+          <li><b>Engineering:</b> pytest and npm tests with GitHub Actions CI.</li>
+        </ul>
+        <p class="note">The live demo runs in the browser on synthetic data.</p>
+        <div class="stack"><span>Python</span><span>FastAPI</span><span>SQLite</span><span>React</span><span>Vite</span><span>Tailwind CSS</span><span>ESP8266</span></div>
+        <div class="plinks" style="margin-top:18px">
+          <a class="plink" href="https://iamsajid0010.github.io/loadshedding-sync/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-up"/></svg>Live demo</a>
+          <a class="plink" href="https://github.com/iamsajid0010/loadshedding-sync" target="_blank" rel="noopener"><svg class="ic fill"><use href="#i-gh"/></svg>Source code</a>
+        </div>
+      </article>
+      <article class="card proj rv">
+        <div class="num">02</div>
+        <h3>Prokolpo Tracker</h3>
+        <p>A bilingual (English and Bangla) transparency-portal prototype for national infrastructure projects, letting citizens explore project progress and budgets from Division to Union level and report suspected irregularities.</p>
+        <ul class="pts">
+          <li><b>Dashboard:</b> project status counts, budget totals, and physical and financial progress.</li>
+          <li><b>Map and updates:</b> satellite project map and a latest-updates feed.</li>
+          <li><b>Role-based demo:</b> user panel and admin and audit area.</li>
+        </ul>
+        <p class="note">All data in the prototype is synthetic.</p>
+        <div class="stack"><span>Web</span><span>Bilingual UI</span><span>Data dashboard</span><span>Vercel</span></div>
+        <div class="plinks" style="margin-top:18px">
+          <a class="plink" href="https://prokolpo-tracker-2.vercel.app/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-up"/></svg>Live demo</a>
+        </div>
+      </article>
+      <article class="card proj rv">
+        <div class="num">03</div>
         <h3>Campus Buddy</h3>
         <p>A voice-first university schedule assistant, built with HTML and JavaScript using the Web Speech API so students can use it by voice.</p>
         <div class="stack"><span>HTML</span><span>JavaScript</span><span>Web Speech API</span></div>
-        <div class="plinks">
+        <div class="plinks" style="margin-top:18px">
           <a class="plink" href="https://iamsajid0010.github.io/campus-buddy" target="_blank" rel="noopener"><svg class="ic"><use href="#i-up"/></svg>Live demo</a>
           <a class="plink" href="https://github.com/iamsajid0010/campus-buddy" target="_blank" rel="noopener"><svg class="ic fill"><use href="#i-gh"/></svg>Source code</a>
         </div>
       </article>
       <article class="card proj rv">
-        <div class="num">02</div>
+        <div class="num">04</div>
         <h3>Hotel Management System</h3>
         <p>A hotel management system for room booking and customer management, backed by a MySQL data layer.</p>
         <div class="stack"><span>Java</span><span>MySQL</span></div>
       </article>
       <article class="card proj rv">
-        <div class="num">03</div>
+        <div class="num">05</div>
         <h3>Image Rating System</h3>
         <p>A platform where users can upload and rate images, with backend data handling.</p>
         <div class="stack"><span>Web</span><span>Backend</span></div>
       </article>
       <article class="card proj rv">
-        <div class="num">04</div>
+        <div class="num">06</div>
         <h3>Hospital Emergency Queue Management</h3>
         <p>Manages patient queues in a hospital emergency department, prioritizing cases by urgency and tracking waiting status.</p>
         <div class="stack"><span>Queues</span><span>Priority scheduling</span></div>
       </article>
       <article class="card proj rv">
-        <div class="num">05</div>
+        <div class="num">07</div>
         <h3>Personal Portfolio Website</h3>
         <p>The site you're viewing: a responsive, multi-section portfolio I designed and built from scratch, with an animated intro, light and dark themes, and a contact form. Hosted on GitHub Pages.</p>
         <div class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span></div>
